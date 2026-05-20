@@ -63,7 +63,7 @@ const Navbar = () => {
             {/* Logo */}
             <Link to="/" className="group flex items-center gap-3 relative z-10">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-red-500 to-red-700 shadow-lg shadow-red-200 transition-transform duration-300 group-hover:scale-105">
-                <img src={logo} alt="StudyServe Logo" className="h-8 w-8 object-contain" />
+                <img src={logo} alt="StudyServe Logo" className="h-8 w-8 object-contain rounded-full" />
               </div>
               <div className="leading-tight">
                 <h1 className="text-xl font-black tracking-tight text-slate-900">
@@ -171,7 +171,7 @@ const Navbar = () => {
               <div className="flex items-center justify-between border-b border-slate-100 px-6 py-5">
                 <Link to="/" className="flex items-center gap-3" onClick={() => setIsSidebarOpen(false)}>
                   <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-red-500 to-red-700 shadow-lg shadow-red-200">
-                    <img src={logo} alt="StudyServe Logo" className="h-6 w-6 object-contain" />
+                    <img src={logo} alt="StudyServe Logo" className="h-6 w-6 object-contain rounded-full" />
                   </div>
                   <div>
                     <p className="text-lg font-black text-slate-900 tracking-tight">StudyServe<span className="text-red-600">.</span></p>

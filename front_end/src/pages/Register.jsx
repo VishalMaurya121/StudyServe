@@ -238,7 +238,7 @@ const Register = () => {
         
       </div>
         {/* Bottom features */}
-          <div className="mt-10 grid w-full max-w-5xl grid-cols-1 gap-6 sm:grid-cols-3">
+          <div className="mt-10 grid w-full max-w-5xl mx-auto grid-cols-1 gap-6 sm:grid-cols-3">
             {features.map((item, index) => (
               <div
                 key={index}

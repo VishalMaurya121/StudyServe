@@ -57,7 +57,7 @@ const Footer = () => {
           <div className="lg:col-span-4 pr-4">
             <Link to="/" className="mb-6 flex items-center gap-3">
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-br from-red-500 to-red-700 shadow-lg shadow-red-900/40">
-                <img src={logo} alt="StudyServe Logo" className="h-7 w-7 object-contain brightness-0 invert" />
+                <img src={logo} alt="StudyServe Logo" className="h-7 w-7 object-contain rounded-full" />
               </div>
               <h2 className="text-2xl font-black tracking-tight text-white">
                 StudyServe<span className="text-red-500">.</span>
